@@ -1,0 +1,30 @@
+# ==============================================================================
+# Фінальний дослідницький проєкт: Вимоги до середовища та версії залежностей
+# Проєкт: Реплікація та економетричний переаналіз Cortez et al. (2009)
+# Автор: Садовик Аліна (група АтаВДвR-11)
+# ==============================================================================
+
+# Core Execution Environment
+R>=4.3.0
+quarto-cli>=1.4.0
+
+# Base & Scientific R Packages (використовуються в пайплайні):
+# - stats (версія ядра R: lm, summary, residuals, fitted, pt, qt, cor, IQR, quantile)
+# - graphics (версія ядра R: plot, barplot, hist, boxplot, points, lines, abline, legend)
+# - grDevices (версія ядра R: png, rgb)
+# - utils (версія ядра R: read.csv, write.csv)
+
+# Recommended R Packages for Extended Notebook Execution:
+# dplyr>=1.1.0
+# ggplot2>=3.4.0
+# sandwich>=3.0.0
+# lmtest>=0.9.40
+# car>=3.1.0
+# scales>=1.2.0
+
+# Optional Python / Jupyter Kernel (для запуску .ipynb у середовищі VS Code / Jupyter):
+jupyter>=1.0.0
+ipykernel>=6.20.0
+pandas>=2.0.0
+numpy>=1.24.0
+

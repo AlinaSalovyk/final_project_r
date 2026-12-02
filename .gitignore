@@ -1,0 +1,15 @@
+# R & Positron / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Jupyter / Quarto temp
+.ipynb_checkpoints/
+.quarto/
+.tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

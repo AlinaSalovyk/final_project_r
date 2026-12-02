@@ -1,0 +1,6 @@
+"Model","Test_RMSE","Test_MAE","Test_R2","Max_Absolute_Error","Cortez_2009_MAD_Benchmark"
+"0. Baseline (Mean Only)",0.868,0.6795,-8e-04,2.8232,"---"
+"1. Model 1 (Alcohol only)",0.7753,0.6133,0.2015,3.5066,"0.50 Red / 0.59 White (MR); 0.46 / 0.45 (SVM)"
+"2. Model 2 (Chemical Core)",0.7363,0.5732,0.2798,3.3188,"0.50 Red / 0.59 White (MR); 0.46 / 0.45 (SVM)"
+"3. Model 3 (Full Physicochemical)",0.7266,0.5529,0.2988,4.0239,"0.50 Red / 0.59 White (MR); 0.46 / 0.45 (SVM)"
+"4. Model 4 (Full + Wine Type)",0.7215,0.5513,0.3085,4.0126,"0.50 Red / 0.59 White (MR); 0.46 / 0.45 (SVM)"

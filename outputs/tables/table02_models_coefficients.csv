@@ -1,0 +1,35 @@
+"Model","Term","Estimate","SE_Classical","SE_HC3","t_stat_HC3","p_value_HC3","CI_95_Low","CI_95_High","R2","Adj_R2","N"
+"Model 1 (Bivariate)","(Intercept)",2.4053,0.0859,0.0879,27.372,"<0.001",2.233,2.5775,0.1974,0.1973,6497
+"Model 1 (Bivariate)","alcohol",0.3253,0.0081,0.0084,38.73,"<0.001",0.3088,0.3418,0.1974,0.1973,6497
+"Model 2 (Core Chemistry)","(Intercept)",2.7092,0.094,0.1003,27.016,"<0.001",2.5126,2.9057,0.2696,0.2692,6497
+"Model 2 (Core Chemistry)","alcohol",0.3176,0.0078,0.0082,38.622,"<0.001",0.3015,0.3337,0.2696,0.2692,6497
+"Model 2 (Core Chemistry)","volatile_acidity",-1.4925,0.0631,0.0646,-23.12,"<0.001",-1.6191,-1.366,0.2696,0.2692,6497
+"Model 2 (Core Chemistry)","sulphates",0.614,0.0647,0.0686,8.951,"<0.001",0.4796,0.7485,0.2696,0.2692,6497
+"Model 2 (Core Chemistry)","citric_acid",-0.1331,0.0697,0.0664,-2.004,"0.0451",-0.2634,-0.0029,0.2696,0.2692,6497
+"Model 3 (Full Physicochemical)","(Intercept)",55.7627,11.8939,12.309,4.53,"<0.001",31.6331,79.8924,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","fixed_acidity",0.0677,0.0156,0.017,3.989,"<0.001",0.0344,0.1009,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","volatile_acidity",-1.3279,0.0774,0.081,-16.389,"<0.001",-1.4867,-1.1691,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","citric_acid",-0.1097,0.0796,0.077,-1.423,"0.155",-0.2607,0.0414,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","residual_sugar",0.0436,0.0052,0.0054,8.044,"<0.001",0.0329,0.0542,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","chlorides",-0.4837,0.3327,0.3359,-1.44,"0.150",-1.1422,0.1748,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","free_sulfur_dioxide",0.006,8e-04,0.0012,5.096,"<0.001",0.0037,0.0083,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","total_sulfur_dioxide",-0.0025,3e-04,3e-04,-8.752,"<0.001",-0.003,-0.0019,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","density",-54.9669,12.1375,12.5734,-4.372,"<0.001",-79.615,-30.3189,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","pH",0.4393,0.0904,0.0958,4.585,"<0.001",0.2515,0.6271,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","sulphates",0.7683,0.0761,0.0766,10.024,"<0.001",0.618,0.9185,0.2921,0.2909,6497
+"Model 3 (Full Physicochemical)","alcohol",0.267,0.0167,0.0171,15.601,"<0.001",0.2335,0.3006,0.2921,0.2909,6497
+"Model 4 (Full + Wine Type Interaction)","(Intercept)",98.5116,14.3425,22.853,4.311,"<0.001",53.7121,143.3111,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","fixed_acidity",0.0804,0.0159,0.0226,3.552,"<0.001",0.036,0.1247,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","volatile_acidity",-1.8353,0.1095,0.1189,-15.431,"<0.001",-2.0685,-1.6022,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","citric_acid",-0.0127,0.0803,0.0773,-0.164,"0.8697",-0.1641,0.1388,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","residual_sugar",0.062,0.0059,0.0082,7.545,"<0.001",0.0459,0.0781,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","chlorides",-0.8314,0.3345,0.3304,-2.516,"0.0119",-1.4791,-0.1837,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","free_sulfur_dioxide",0.0046,8e-04,0.0012,3.862,"<0.001",0.0023,0.0069,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","total_sulfur_dioxide",-0.0012,3e-04,3e-04,-3.609,"<0.001",-0.0019,-6e-04,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","density",-98.0387,14.5644,23.162,-4.233,"<0.001",-143.4439,-52.6335,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","pH",0.4691,0.0907,0.1112,4.218,"<0.001",0.2511,0.6872,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","sulphates",0.7435,0.0763,0.0797,9.331,"<0.001",0.5873,0.8997,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","alcohol",0.2449,0.0196,0.0299,8.188,"<0.001",0.1863,0.3036,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","is_red",0.5604,0.2354,0.2498,2.243,"0.0249",0.0707,1.0501,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","alcohol:is_red",-0.0435,0.0205,0.0225,-1.93,"0.0536",-0.0876,7e-04,0.2992,0.2977,6497
+"Model 4 (Full + Wine Type Interaction)","volatile_acidity:is_red",0.6531,0.1525,0.1642,3.978,"<0.001",0.3313,0.975,0.2992,0.2977,6497
